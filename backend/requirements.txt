@@ -1,0 +1,13 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+python-dotenv>=1.0
+numpy
+opencv-python-headless
+onnxruntime
+insightface
+huggingface_hub
+supabase>=2.0.0
+rapidocr-onnxruntime
+pillow
+livekit-api
